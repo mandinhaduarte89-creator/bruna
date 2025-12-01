@@ -6,9 +6,9 @@ import { useToast } from "@/hooks/use-toast";
 import floralDecoration from "@/assets/floral-decoration.png";
 
 const URL_CONVIDADOS =
-  "https://script.google.com/macros/s/AKfycbzaqdFMY6G73tyEHOcmFtvRGkNaxHpPNJtFA9PIu2Psv4-piu0iZjK9pGKfJbSBYEgG/exec";
+  "https://script.google.com/macros/s/AKfycbwTHFW7TcN6QU9OHcDiKtOPV0Ffj9uAjBSVpU0xCY-_P3ni4qsp6IzO0cZZ0Ti5NHoj/exec";
 const URL_CONFIRMADOS =
-  "https://script.google.com/macros/s/AKfycbzaqdFMY6G73tyEHOcmFtvRGkNaxHpPNJtFA9PIu2Psv4-piu0iZjK9pGKfJbSBYEgG/exec";
+  "https://script.google.com/macros/s/AKfycbwTHFW7TcN6QU9OHcDiKtOPV0Ffj9uAjBSVpU0xCY-_P3ni4qsp6IzO0cZZ0Ti5NHoj/exec";
 
 interface GuestInfo {
   nome: string;
